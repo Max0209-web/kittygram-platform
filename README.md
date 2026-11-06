@@ -1,5 +1,15 @@
 # Kittygram Platform
 
+Full-stack каталог питомцев: React на клиенте, Django REST Framework на сервере. Есть авторизация, карточки, коллекции, фильтры, лайки и разграничение прав владельца и администратора.
+
+Показывает работу с API, моделями данных и клиентским интерфейсом. Отдельная учебная версия для поиска потерявшихся котов находится в [KittyGram](https://github.com/Max0209-web/KittyGram); это разные проекты.
+
+[Основное портфолио](https://max0209-web.github.io/developer-portfolio/) · [Связь](https://t.me/VCVCRVD)
+
+## Техническая документация
+
+# Kittygram Platform
+
 Full-stack pet catalog application with a Django REST API and a React frontend. This repository combines the backend and frontend parts into one public portfolio snapshot.
 
 ## Backend
